@@ -1,0 +1,123 @@
+*{
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+    box-sizing: border-box;
+}
+body {
+    font-size: 15pt;
+    background-color: #828282;
+    margin-top: 160px;
+}
+.timer-contain{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:360px;
+    height: 120px;
+    background-color: #934827;
+    border-radius: 14px;
+    margin:0 auto 0 auto;
+}
+.days-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.input1{
+    width: 80px;
+    height: 60px;
+    font-size: 40px;
+    background-color: #161518;
+    color: white;
+    text-align: center;
+}
+.p1{
+    width: 80px;
+    margin-top: 7px;
+    font-size: 16px;
+    color: #EEA975;
+    text-align: center;
+}
+.hours-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.input2{
+    width: 80px;
+    height: 60px;
+    font-size: 40px;
+    background-color: #161518;
+    color: white;
+    text-align: center;
+}
+.p2{
+    width: 80px;
+    margin-top: 7px;
+    font-size: 16px;    
+    color: #EEA975;
+    text-align: center;
+}
+.minutes-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}
+.input3{
+    width: 80px;
+    height: 60px;
+    font-size: 40px;
+    background-color: #161518;
+    color: white;
+    text-align: center;   
+}
+.p3{
+    width: 80px;
+    margin-top: 7px;
+    font-size: 16px;   
+    color: #EEA975;
+    text-align: center;
+}
+.seconds-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.input4{
+    width: 80px;
+    height: 60px;
+    font-size: 40px;
+    background-color: #161518;
+    color: white;
+    text-align: center;
+}
+.p4{
+    width: 80px;
+    margin-top: 7px;
+    font-size: 16px;    
+    color: #EEA975;
+    text-align: center;
+}
+.btn,.btn2,.btn3{
+    width:350px;
+    height: 50px;
+    border-radius:10px;
+    font-size: 20px;
+    background-color: #38393E;
+    text-align: center;
+    margin: 10px;
+    margin-left: 35px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
