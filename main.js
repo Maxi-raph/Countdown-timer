@@ -12,13 +12,13 @@ let displayhour = 0
 let displayday = 0
 let timerId = null
 function updatesecs() {
-  displaysecs.value = displaysec
+  displaysecs.value = String(displaysec).padStart(2,'0')
 }
 function updatemins() {
-  displaymins.value = displaymin
+  displaymins.value = String(displaymin).padStart(2,'0')
 }
 function updatehours() {
-  displayhours.value = displayhour
+  displayhours.value = String(displayhour).padStart(2,'0')
 }
 function updatedays() {
   displaydays.value = displayday
@@ -88,6 +88,7 @@ startbtn.addEventListener('click', () => {
      }*/
      if (displaysec > 0) {
        displaysec--
+       
      }
     if (displaysec <= 0 && displaymin > 0) {
       displaymin -= 1
